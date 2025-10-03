@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Recuperação de Senha</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/recuperaçaosenha.css') }}"></head>
+  <script src="{{ url_for('static', filename='js/recuperaçaosenha.js') }}"></script>
+ 
+</head>
+<body>
+  <div class="container">
+    <h2>Recuperar Senha</h2>
+    <input type="email" id="recoverEmail" placeholder="Digite seu email">
+    <button onclick="recover()">Enviar</button>
+    <a href="{{url_for('login')}}">Voltar ao Login</a>
+    
+  </div>
+</body>
+</html>

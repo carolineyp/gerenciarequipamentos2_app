@@ -10,11 +10,12 @@
 <body>
   <div class="container">
     <h2>Login</h2>
+    <h4>olá {{usuario}} !</h4>
     <input type="text" id="user" placeholder="Usuário">
     <input type="password" id="pass" placeholder="Senha">
-    <button onclick="login()">Entrar</button>
-    <a href="cadastro.html">Cadastrar</a>
-    <a href="recuperaçaosenha.html">Esqueceu a senha?</a>
+    <button onclick="login()" >Entrar</button>
+    <a href="{{url_for('cadastrar')}}" >Cadastrar</a>
+    <a href="{{url_for('recuperaçaosenha')}}">Esqueceu a senha?</a>
   </div>
 </body>
 </html>
